@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===========================================================
+   Original custom CSS migrated from the inline <style> block
+   =========================================================== */
+    body {
+      font-family: 'Cairo', 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    @keyframes scanPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(79, 70, 229, 0.45); }
+      50% { box-shadow: 0 0 0 14px rgba(79, 70, 229, 0); }
+    }
+    .bio-pulse { animation: scanPulse 1.8s infinite; }
+    body.dark-mode { background-color: #090e1a !important; color: #f1f5f9 !important; }
+    body.dark-mode .bg-white { background-color: #111827 !important; color: #f1f5f9 !important; }
+    body.dark-mode .bg-slate-50, body.dark-mode .bg-slate-50\/70, body.dark-mode .bg-slate-100 { background-color: #1e293b !important; color: #e2e8f0 !important; }
+    body.dark-mode .border-slate-200, body.dark-mode .border-slate-100, body.dark-mode .border-slate-300 { border-color: #334155 !important; }
+    body.dark-mode .text-slate-900, body.dark-mode .text-slate-800 { color: #f8fafc !important; }
+    body.dark-mode .text-slate-700, body.dark-mode .text-slate-600 { color: #cbd5e1 !important; }
+    body.dark-mode .text-slate-500 { color: #94a3b8 !important; }
+    body.dark-mode input, body.dark-mode select, body.dark-mode textarea { background-color: #0f172a !important; color: #f8fafc !important; border-color: #334155 !important; }
+    body.dark-mode tr:hover { background-color: #1e293b !important; }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #ffffff !important; }
+      .print-only-area { display: block !important; border: none !important; box-shadow: none !important; }
+    }

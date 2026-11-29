@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ZAGH HR</string>
+    <string name="title_activity_main">ZAGH HR</string>
+    <string name="package_name">com.zagh.hr</string>
+    <string name="custom_url_scheme">com.zagh.hr</string>
+</resources>

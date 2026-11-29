@@ -1,0 +1,58 @@
+{
+  "name": "zagh-hr",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "cap:sync": "npm run build && npx cap sync",
+    "cap:android": "npm run cap:sync && npx cap open android",
+    "cap:ios": "npm run cap:sync && npx cap open ios",
+    "electron:dev": "electron . ",
+    "electron:build": "npm run build && electron-builder"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/cli": "^8.6.3",
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/ios": "^8.6.3",
+    "chart.js": "4.4.1",
+    "lucide": "0.460.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.17",
+    "vite": "^5.4.0",
+    "vite-plugin-pwa": "^2.0.0"
+  },
+  "build": {
+    "appId": "com.zagh.hr",
+    "productName": "ZAGH HR",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*"
+    ],
+    "mac": {
+      "icon": "public/icon-512.png",
+      "target": "dmg"
+    },
+    "win": {
+      "icon": "public/icon-512.png",
+      "target": "nsis"
+    },
+    "linux": {
+      "icon": "public/icon-512.png",
+      "target": "AppImage",
+      "category": "Office"
+    }
+  }
+}
